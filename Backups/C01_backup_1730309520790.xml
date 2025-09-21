@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ChapterData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<id>931785280</id>
+	<gameName>HumaN</gameName>
+	<saveTime>1730303286174</saveTime>
+	<chapterName>C01</chapterName>
+	<editorVersion>1.53</editorVersion>
+	<characters><list>
+		<string>Main</string>
+	</list></characters>
+	<variables><list>
+	</list></variables>
+	<locations><list>
+		<LocationData>
+			<id>915325942</id>
+			<locationName>WorldMap</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>166390840</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>243562048</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>194409888</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>758702390</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>528523856</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>257752261</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+			</list></locationInteractions>
+		</LocationData>
+	</list></locations>
+</ChapterData>

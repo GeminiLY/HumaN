@@ -1,0 +1,1390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ChapterData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<id>931785280</id>
+	<gameName>HumaN</gameName>
+	<saveTime>1730484872977</saveTime>
+	<chapterName>C01</chapterName>
+	<editorVersion>1.53</editorVersion>
+	<characters><list>
+		<string>Main</string>
+		<string>Unicorn</string>
+		<string>Zero</string>
+	</list></characters>
+	<variables><list>
+		<string>CntArtilleryNum</string>
+		<string>CntFighterPlaneNum</string>
+		<string>CntPlayerHP</string>
+		<string>CntTorpedNum</string>
+		<string>CntenemyAHP</string>
+		<string>enemyAIsDie</string>
+		<string>enemyBIsDie</string>
+		<string>enemyCIsDie</string>
+	</list></variables>
+	<locations><list>
+		<LocationData>
+			<id>878398043</id>
+			<locationName>void</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>893645231</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>6</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>944260034</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>448359186</id>
+							<connectedToId>4241102</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>13</xPos> 
+						<yPos>14</yPos> 
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionForkNode"> 
+						<id>4241102</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>638523700</id>
+							<connectedToId>603404056</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+						<Output xsi:type="Output"> 
+							<id>607417371</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>true</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>91</xPos> 
+						<yPos>15</yPos> 
+						<firstTimeTargetNode>603404056</firstTimeTargetNode>
+						<defaultOutput>-1</defaultOutput>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>603404056</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>78519428</id>
+							<connectedToId>405012837</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D01_L01</audioID>
+								<textToEditor>第XXX次重启开始。。。</textToEditor>
+								<textToUnity>第XXX次重启开始。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>168</xPos> 
+						<yPos>16</yPos> 
+						<sequenceNr>1</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>405012837</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>271702857</id>
+							<connectedToId>622916292</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D02_L01</audioID>
+								<textToEditor>。。。。。。重启中。。。。。。</textToEditor>
+								<textToUnity>。。。。。。重启中。。。。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>243</xPos> 
+						<yPos>16</yPos> 
+						<sequenceNr>2</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>622916292</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>718485115</id>
+							<connectedToId>358084337</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D03_L01</audioID>
+								<textToEditor>。。。。。。</textToEditor>
+								<textToUnity>。。。。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>321</xPos> 
+						<yPos>17</yPos> 
+						<sequenceNr>3</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>358084337</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>560234107</id>
+							<connectedToId>596322404</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D04_L01</audioID>
+								<textToEditor>。。。重启完成。。。</textToEditor>
+								<textToUnity>。。。重启完成。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>391</xPos> 
+						<yPos>16</yPos> 
+						<sequenceNr>4</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+						<id>596322404</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>460089228</id>
+							<connectedToId>327562490</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>464</xPos> 
+						<yPos>16</yPos> 
+						<function>ShowCharacter</function>
+						<parameters><list>
+							<CodenodeParameter><name>character</name><value>Zero</value><type>Character</type></CodenodeParameter>
+							<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+						</list></parameters>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>327562490</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>926601979</id>
+							<connectedToId>484143354</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D05_L01</audioID>
+								<textToEditor>这一次。。。</textToEditor>
+								<textToUnity>这一次。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>550</xPos> 
+						<yPos>19</yPos> 
+						<sequenceNr>5</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>484143354</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>416353865</id>
+							<connectedToId>362491361</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D06_L01</audioID>
+								<textToEditor>也拜托您了。。。</textToEditor>
+								<textToUnity>也拜托您了。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>639</xPos> 
+						<yPos>28</yPos> 
+						<sequenceNr>6</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionTransitionNode"> 
+						<id>362491361</id>
+						<xPos>747</xPos> 
+						<yPos>30</yPos> 
+						<targetLocation>stormSea</targetLocation>
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>155755707</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>584299948</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>179281612</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+				<InteractionData>
+					<id>166966802</id>
+					<interactionName>Zero</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_void_Zero</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.48301485</x>
+					<y>0.4215501</y>
+					<dialogCounters>0</dialogCounters>
+					<imageOffsetX>8</imageOffsetX>
+					<imageOffsetY>60</imageOffsetY>
+					<zoom>48</zoom>
+					<conditions><list>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>308772081</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>747206984</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>100</xPos> 
+							<yPos>100</yPos> 
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+			</list></locationInteractions>
+		</LocationData>
+		<LocationData>
+			<id>348028400</id>
+			<locationName>stormSea</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>945616495</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>2</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>206838765</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>638845518</id>
+							<connectedToId>266350589</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>20</xPos> 
+						<yPos>40</yPos> 
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+						<id>266350589</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>260680428</id>
+							<connectedToId>964546962</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>72</xPos> 
+						<yPos>131</yPos> 
+						<conditionID>CntPlayerHP</conditionID>
+						<state>5</state>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+						<id>727030824</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>900257750</id>
+							<connectedToId>826795728</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>120</xPos> 
+						<yPos>45</yPos> 
+						<function>ShowCharacter</function>
+						<parameters><list>
+							<CodenodeParameter><name>character</name><value>Unicorn</value><type>Character</type></CodenodeParameter>
+							<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+						</list></parameters>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+						<id>964546962</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>538311063</id>
+							<connectedToId>649331499</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>143</xPos> 
+						<yPos>131</yPos> 
+						<conditionID>CntArtilleryNum</conditionID>
+						<state>4</state>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>826795728</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>150615981</id>
+							<connectedToId>680838637</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_stormSea_Enter_D01_L01</audioID>
+								<textToEditor>指挥官，发现敌舰，请指挥！</textToEditor>
+								<textToUnity>指挥官，发现敌舰，请指挥！</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>204</xPos> 
+						<yPos>45</yPos> 
+						<sequenceNr>1</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+						<id>649331499</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>886700317</id>
+							<connectedToId>121441338</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>214</xPos> 
+						<yPos>131</yPos> 
+						<conditionID>CntFighterPlaneNum</conditionID>
+						<state>4</state>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionActNode"> 
+						<id>680838637</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>651138383</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>283</xPos> 
+						<yPos>45</yPos> 
+						<sequenceNr>1</sequenceNr>
+						<commentText></commentText>
+						<lines><list>
+							<ActLine>
+								<id>267421653</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L01</audioID>
+									<textToEditor>我方生命值为5点，点击左上角查看当前生命值</textToEditor>
+									<textToUnity>我方生命值为5点，点击左上角查看当前生命值</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>589168034</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L02</audioID>
+									<textToEditor>敌方有三种单位，包括战列，航母，巡洋。每种的单位生命值都为3点</textToEditor>
+									<textToUnity>敌方有三种单位，包括战列，航母，巡洋。每种的单位生命值都为3点</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>95978556</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L03</audioID>
+									<textToEditor>我方有3种攻击手段：火炮，战机，鱼雷。</textToEditor>
+									<textToUnity>我方有3种攻击手段：火炮，战机，鱼雷。</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>355186107</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L04</audioID>
+									<textToEditor>火炮：攻击战列时50%概率造成1点伤害，攻击航母时大概率造成1点伤害，攻击巡洋方大概率受到1点伤害</textToEditor>
+									<textToUnity>火炮：攻击战列时50%概率造成1点伤害，攻击航母时大概率造成1点伤害，攻击巡洋方大概率受到1点伤害</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>66582037</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L05</audioID>
+									<textToEditor>战机：攻击战列时大概率受到1点伤害，攻击航母时50%概率造成1点伤害，攻击巡洋时大概率造成1点伤害</textToEditor>
+									<textToUnity>战机：攻击战列时大概率受到1点伤害，攻击航母时50%概率造成1点伤害，攻击巡洋时大概率造成1点伤害</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>141061656</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L06</audioID>
+									<textToEditor>鱼雷：攻击战列时大概率造成1点伤害，攻击航母时大概率受到1点伤害，攻击巡洋时50%概率造成1点伤害</textToEditor>
+									<textToUnity>鱼雷：攻击战列时大概率造成1点伤害，攻击航母时大概率受到1点伤害，攻击巡洋时50%概率造成1点伤害</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>375766860</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L07</audioID>
+									<textToEditor>我方攻击手段存在次数限制，点击右下角查看详情</textToEditor>
+									<textToUnity>我方攻击手段存在次数限制，点击右下角查看详情</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>260345726</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Enter_A01_L08</audioID>
+									<textToEditor>当我方生命值归0，或攻击次数耗尽时，仍然存在敌方单位时，游戏结束</textToEditor>
+									<textToUnity>当我方生命值归0，或攻击次数耗尽时，仍然存在敌方单位时，游戏结束</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+						</list></lines>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+						<id>121441338</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>463578607</id>
+							<connectedToId>727030824</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>286</xPos> 
+						<yPos>131</yPos> 
+						<conditionID>CntTorpedNum</conditionID>
+						<state>4</state>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+						<id>370390630</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>290513855</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>587</xPos> 
+						<yPos>171</yPos> 
+						<function>ShowCharacter</function>
+						<parameters><list>
+							<CodenodeParameter><name>character</name><value>Main</value><type>Character</type></CodenodeParameter>
+							<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+						</list></parameters>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>662732096</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>290108859</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_stormSea_Enter_D02_L01</audioID>
+								<textToEditor>发生什么了？</textToEditor>
+								<textToUnity>发生什么了？</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>618</xPos> 
+						<yPos>71</yPos> 
+						<sequenceNr>2</sequenceNr>
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>51111879</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>126508305</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>921356525</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+				<InteractionData>
+					<id>16766278</id>
+					<interactionName>enemyA</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_stormSea_enemyA</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.1886058</x>
+					<y>0.5122873</y>
+					<dialogCounters>6</dialogCounters>
+					<imageOffsetX>0</imageOffsetX>
+					<imageOffsetY>0</imageOffsetY>
+					<zoom>51</zoom>
+					<conditions><list>
+						<Condition>
+							<id>195979245</id>
+							<conditionID>enemyAIsDie</conditionID>
+							<evaluationState>false</evaluationState>
+							<comparisonOperator>==</comparisonOperator>
+						</Condition>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>572613761</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>863806010</id>
+								<connectedToId>268648615</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>8</xPos> 
+							<yPos>3</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+							<id>268648615</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>178283311</id>
+								<connectedToId>58142466</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>83</xPos> 
+							<yPos>52</yPos> 
+							<conditionID>CntenemyAHP</conditionID>
+							<state>3</state>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>58142466</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>544713786</id>
+								<connectedToId>866386466</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D01_L01</audioID>
+									<textToEditor>Artillery</textToEditor>
+									<textToUnity>Artillery</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="DialogChoice"> 
+								<id>455882711</id>
+								<connectedToId>276206839</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D01_L02</audioID>
+									<textToEditor>Fighter Plane</textToEditor>
+									<textToUnity>Fighter Plane</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="DialogChoice"> 
+								<id>3809817</id>
+								<connectedToId>694327743</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D01_L03</audioID>
+									<textToEditor>Torpedo</textToEditor>
+									<textToUnity>Torpedo</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="DialogChoice"> 
+								<id>720000999</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D01_L04</audioID>
+									<textToEditor>Wait</textToEditor>
+									<textToUnity>Wait</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>170</xPos> 
+							<yPos>52</yPos> 
+							<sequenceNr>1</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+							<id>694327743</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>554590410</id>
+								<connectedToId>921160445</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>264</xPos> 
+							<yPos>187</yPos> 
+							<function>ShowCharacter</function>
+							<parameters><list>
+								<CodenodeParameter><name>character</name><value>Unicorn</value><type>Character</type></CodenodeParameter>
+								<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+							</list></parameters>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDiceNode"> 
+							<id>866386466</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>648260681</id>
+								<connectedToId>929462260</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>859019146</id>
+								<connectedToId>929462260</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>911090940</id>
+								<connectedToId>929462260</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>253656760</id>
+								<connectedToId>929462260</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>379207587</id>
+								<connectedToId>929462260</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>571980040</id>
+								<connectedToId>694327743</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>351</xPos> 
+							<yPos>16</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDiceNode"> 
+							<id>276206839</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>217065064</id>
+								<connectedToId>929462260</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>211014005</id>
+								<connectedToId>694327743</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+							<Output xsi:type="Output"> 
+								<id>175795394</id>
+								<connectedToId>694327743</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>353</xPos> 
+							<yPos>99</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>921160445</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>562024286</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D05_L01</audioID>
+									<textToEditor>攻击未命中！</textToEditor>
+									<textToUnity>攻击未命中！</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>374</xPos> 
+							<yPos>182</yPos> 
+							<sequenceNr>5</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+							<id>929462260</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>391046342</id>
+								<connectedToId>498291832</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>499</xPos> 
+							<yPos>11</yPos> 
+							<function>ShowCharacter</function>
+							<parameters><list>
+								<CodenodeParameter><name>character</name><value>Unicorn</value><type>Character</type></CodenodeParameter>
+								<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+							</list></parameters>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>498291832</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>711059533</id>
+								<connectedToId>933858282</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D06_L01</audioID>
+									<textToEditor>攻击命中！</textToEditor>
+									<textToUnity>攻击命中！</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>586</xPos> 
+							<yPos>23</yPos> 
+							<sequenceNr>6</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+							<id>933858282</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>434466733</id>
+								<connectedToId>26122842</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>672</xPos> 
+							<yPos>29</yPos> 
+							<conditionID>enemyAIsDie</conditionID>
+							<state>true</state>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>651403931</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>561570961</id>
+								<connectedToId>256504466</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D02_L01</audioID>
+									<textToEditor>所有敌人都撤退了！</textToEditor>
+									<textToUnity>所有敌人都撤退了！</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>701</xPos> 
+							<yPos>205</yPos> 
+							<sequenceNr>2</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionGetConditionNode"> 
+							<id>26122842</id>
+						<outputs><list>
+							<Output xsi:type="FlowCondition"> 
+								<id>23683783</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>true</isDefault>
+								<commentText></commentText>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="FlowCondition"> 
+								<id>232461046</id>
+								<connectedToId>630424749</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<conditions><list>
+								<Condition>
+									<id>800284918</id>
+									<conditionID>enemyAIsDie</conditionID>
+									<evaluationState>true</evaluationState>
+									<comparisonOperator>==</comparisonOperator>
+								</Condition>
+								<Condition>
+									<id>150586794</id>
+									<conditionID>enemyBIsDie</conditionID>
+									<evaluationState>true</evaluationState>
+									<comparisonOperator>==</comparisonOperator>
+								</Condition>
+								<Condition>
+									<id>459266067</id>
+									<conditionID>enemyCIsDie</conditionID>
+									<evaluationState>true</evaluationState>
+									<comparisonOperator>==</comparisonOperator>
+								</Condition>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>784</xPos> 
+							<yPos>34</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>256504466</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>606126192</id>
+								<connectedToId>957542712</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D03_L01</audioID>
+									<textToEditor>任务完成！</textToEditor>
+									<textToUnity>任务完成！</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>798</xPos> 
+							<yPos>206</yPos> 
+							<sequenceNr>3</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+							<id>630424749</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>271512310</id>
+								<connectedToId>651403931</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>876</xPos> 
+							<yPos>28</yPos> 
+							<function>ShowCharacter</function>
+							<parameters><list>
+								<CodenodeParameter><name>character</name><value>Unicorn</value><type>Character</type></CodenodeParameter>
+								<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+							</list></parameters>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>957542712</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>612860460</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyA_D04_L01</audioID>
+									<textToEditor>回去吧，指挥官！</textToEditor>
+									<textToUnity>回去吧，指挥官！</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>909</xPos> 
+							<yPos>237</yPos> 
+							<sequenceNr>4</sequenceNr>
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+				<InteractionData>
+					<id>563327660</id>
+					<interactionName>enemyB</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_stormSea_enemyB</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.48018402</x>
+					<y>0.5085066</y>
+					<dialogCounters>1</dialogCounters>
+					<imageOffsetX>0</imageOffsetX>
+					<imageOffsetY>0</imageOffsetY>
+					<zoom>39</zoom>
+					<conditions><list>
+						<Condition>
+							<id>876037493</id>
+							<conditionID>enemyBIsDie</conditionID>
+							<evaluationState>false</evaluationState>
+							<comparisonOperator>==</comparisonOperator>
+						</Condition>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>724938117</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>325010416</id>
+								<connectedToId>828848634</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>100</xPos> 
+							<yPos>100</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>828848634</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>14602440</id>
+								<connectedToId>801876522</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyB_D01_L01</audioID>
+									<textToEditor>Attack</textToEditor>
+									<textToUnity>Attack</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="DialogChoice"> 
+								<id>367866723</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyB_D01_L02</audioID>
+									<textToEditor>Waiit</textToEditor>
+									<textToUnity>Waiit</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>210</xPos> 
+							<yPos>100</yPos> 
+							<sequenceNr>1</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+							<id>801876522</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>4649774</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>320</xPos> 
+							<yPos>100</yPos> 
+							<conditionID>enemyBIsDie</conditionID>
+							<state>true</state>
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+				<InteractionData>
+					<id>703995493</id>
+					<interactionName>enemyC</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_stormSea_enemyC</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.80007076</x>
+					<y>0.49149337</y>
+					<dialogCounters>1</dialogCounters>
+					<imageOffsetX>0</imageOffsetX>
+					<imageOffsetY>0</imageOffsetY>
+					<zoom>46</zoom>
+					<conditions><list>
+						<Condition>
+							<id>453246360</id>
+							<conditionID>enemyCIsDie</conditionID>
+							<evaluationState>false</evaluationState>
+							<comparisonOperator>==</comparisonOperator>
+						</Condition>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>875290097</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>91872139</id>
+								<connectedToId>414324590</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>100</xPos> 
+							<yPos>100</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>414324590</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>9833603</id>
+								<connectedToId>170937406</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyC_D01_L01</audioID>
+									<textToEditor>Attack</textToEditor>
+									<textToUnity>Attack</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="DialogChoice"> 
+								<id>502434390</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_enemyC_D01_L02</audioID>
+									<textToEditor>Waiit</textToEditor>
+									<textToUnity>Waiit</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>210</xPos> 
+							<yPos>100</yPos> 
+							<sequenceNr>1</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionSetConditionNode"> 
+							<id>170937406</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>21809317</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>320</xPos> 
+							<yPos>100</yPos> 
+							<conditionID>enemyCIsDie</conditionID>
+							<state>true</state>
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+				<InteractionData>
+					<id>766972253</id>
+					<interactionName>Leave</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_stormSea_Leave</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.5042463</x>
+					<y>0.92816633</y>
+					<dialogCounters>1</dialogCounters>
+					<imageOffsetX>0</imageOffsetX>
+					<imageOffsetY>0</imageOffsetY>
+					<zoom>100</zoom>
+					<conditions><list>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>770502254</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>73215056</id>
+								<connectedToId>708235025</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>100</xPos> 
+							<yPos>100</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionGetConditionNode"> 
+							<id>708235025</id>
+						<outputs><list>
+							<Output xsi:type="FlowCondition"> 
+								<id>511677402</id>
+								<connectedToId>414644950</connectedToId>
+								<isDefault>true</isDefault>
+								<commentText></commentText>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+							<Output xsi:type="FlowCondition"> 
+								<id>551026946</id>
+								<connectedToId>275923601</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<conditions><list>
+								<Condition>
+									<id>589011718</id>
+									<conditionID>enemyAIsDie</conditionID>
+									<evaluationState>true</evaluationState>
+									<comparisonOperator>==</comparisonOperator>
+								</Condition>
+								<Condition>
+									<id>915595417</id>
+									<conditionID>enemyBIsDie</conditionID>
+									<evaluationState>true</evaluationState>
+									<comparisonOperator>==</comparisonOperator>
+								</Condition>
+								<Condition>
+									<id>927394693</id>
+									<conditionID>enemyCIsDie</conditionID>
+									<evaluationState>true</evaluationState>
+									<comparisonOperator>==</comparisonOperator>
+								</Condition>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>219</xPos> 
+							<yPos>89</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+							<id>414644950</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>732968228</id>
+								<connectedToId>11854259</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>307</xPos> 
+							<yPos>167</yPos> 
+							<function>ShowCharacter</function>
+							<parameters><list>
+								<CodenodeParameter><name>character</name><value>Unicorn</value><type>Character</type></CodenodeParameter>
+								<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+							</list></parameters>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+							<id>11854259</id>
+						<outputs><list>
+							<Output xsi:type="DialogChoice"> 
+								<id>535372084</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_stormSea_Leave_D01_L01</audioID>
+									<textToEditor>还有敌人在哦</textToEditor>
+									<textToUnity>还有敌人在哦</textToUnity>
+								</voiceactingData>
+								<conditions><list>
+								</list></conditions>
+							</Output>
+						</list></outputs>
+							<xPos>392</xPos> 
+							<yPos>166</yPos> 
+							<sequenceNr>1</sequenceNr>
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionTransitionNode"> 
+							<id>275923601</id>
+							<xPos>431</xPos> 
+							<yPos>82</yPos> 
+							<targetLocation>harbourDistrict</targetLocation>
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+			</list></locationInteractions>
+		</LocationData>
+		<LocationData>
+			<id>328249637</id>
+			<locationName>harbourDistrict</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>428666586</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>702017917</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>418152295</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>498297101</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>149484256</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>192259626</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+			</list></locationInteractions>
+		</LocationData>
+	</list></locations>
+</ChapterData>

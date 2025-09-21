@@ -1,0 +1,192 @@
+<gameStateData>
+   <chapterName>C01</chapterName>
+   <activeLocation>TheTowerofSiren</activeLocation>
+   <activeFlowNode>-1</activeFlowNode>
+   <variables>
+      <mVariablesList>
+         <list>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyAIsDie</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyBIsDie</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyCIsDie</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntPlayerHP</mVariableName>
+               <mValue>5</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>isSupplied</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntArtilleryNum</mVariableName>
+               <mValue>3</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntEvent</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntFighterPlaneNum</mVariableName>
+               <mValue>3</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntHumanity</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntPlayerDice</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntPruifierDice</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntTorpedNum</mVariableName>
+               <mValue>3</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntenemyAHP</mVariableName>
+               <mValue>2</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntenemyBHP</mVariableName>
+               <mValue>2</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntenemyCHP</mVariableName>
+               <mValue>2</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>Event1isOK</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>Event2isOK</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>Event3isOK</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>TBSystemActivited</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>canLeave</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyPart1Die</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyPart2Die</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyPart3Die</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>haveCheckTBTower</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>lastQ1</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>lastQ2</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>lastQ3</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordA</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordB</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordC</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordD</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordE</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>trustBuilder</mVariableName>
+               <mValue>true</mValue>
+            </object>
+         </list>
+      </mVariablesList>
+   </variables>
+   <inCutscene>false</inCutscene>
+   <forkNodesVisitedList>
+      <hashSet>
+         <object class="java.lang.Long">631722487</object>
+         <object class="java.lang.Long">289259235</object>
+      </hashSet>
+   </forkNodesVisitedList>
+   <actLinesPlayedList>
+      <hashSet>
+         <object class="java.lang.Long">733494392</object>
+         <object class="java.lang.Long">197415233</object>
+         <object class="java.lang.Long">33337402</object>
+         <object class="java.lang.Long">679809731</object>
+         <object class="java.lang.Long">501767087</object>
+         <object class="java.lang.Long">929714413</object>
+         <object class="java.lang.Long">174816864</object>
+         <object class="java.lang.Long">596564419</object>
+         <object class="java.lang.Long">423294964</object>
+         <object class="java.lang.Long">804634021</object>
+         <object class="java.lang.Long">749094706</object>
+         <object class="java.lang.Long">76918851</object>
+         <object class="java.lang.Long">631162567</object>
+         <object class="java.lang.Long">932625738</object>
+         <object class="java.lang.Long">931251421</object>
+         <object class="java.lang.Long">890445583</object>
+         <object class="java.lang.Long">595533986</object>
+         <object class="java.lang.Long">401002745</object>
+         <object class="java.lang.Long">834496415</object>
+         <object class="java.lang.Long">464364425</object>
+         <object class="java.lang.Long">440085790</object>
+         <object class="java.lang.Long">961193895</object>
+         <object class="java.lang.Long">136226734</object>
+         <object class="java.lang.Long">759455413</object>
+         <object class="java.lang.Long">583593659</object>
+         <object class="java.lang.Long">936223102</object>
+         <object class="java.lang.Long">2622940</object>
+         <object class="java.lang.Long">724164381</object>
+         <object class="java.lang.Long">846610306</object>
+         <object class="java.lang.Long">91372357</object>
+         <object class="java.lang.Long">496039975</object>
+         <object class="java.lang.Long">378089713</object>
+         <object class="java.lang.Long">896648328</object>
+         <object class="java.lang.Long">28793869</object>
+         <object class="java.lang.Long">307269356</object>
+      </hashSet>
+   </actLinesPlayedList>
+   <savefileName>Player1</savefileName>
+   <chapterNotStarted>false</chapterNotStarted>
+   <gameOver>false</gameOver>
+</gameStateData>

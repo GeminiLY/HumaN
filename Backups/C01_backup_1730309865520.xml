@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ChapterData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<id>931785280</id>
+	<gameName>HumaN</gameName>
+	<saveTime>1730309815682</saveTime>
+	<chapterName>C01</chapterName>
+	<editorVersion>1.53</editorVersion>
+	<characters><list>
+		<string>Main</string>
+	</list></characters>
+	<variables><list>
+	</list></variables>
+	<locations><list>
+		<LocationData>
+			<id>915325942</id>
+			<locationName>WorldMap</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>166390840</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>1</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>243562048</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>194409888</id>
+							<connectedToId>55175282</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionForkNode"> 
+						<id>55175282</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>669787978</id>
+							<connectedToId>36910944</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+						<Output xsi:type="Output"> 
+							<id>311873117</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>true</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>209</xPos> 
+						<yPos>99</yPos> 
+						<firstTimeTargetNode>36910944</firstTimeTargetNode>
+						<defaultOutput>-1</defaultOutput>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionActNode"> 
+						<id>36910944</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>207978322</id>
+							<connectedToId>547239906</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>358</xPos> 
+						<yPos>108</yPos> 
+						<sequenceNr>1</sequenceNr>
+						<commentText></commentText>
+						<lines><list>
+							<ActLine>
+								<id>711058563</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_WorldMap_Enter_A01_L01</audioID>
+									<textToEditor>1</textToEditor>
+									<textToUnity>1</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>125218746</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_WorldMap_Enter_A01_L02</audioID>
+									<textToEditor>2</textToEditor>
+									<textToUnity>2</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>915928706</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_WorldMap_Enter_A01_L03</audioID>
+									<textToEditor>3</textToEditor>
+									<textToUnity>3</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+						</list></lines>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+						<id>547239906</id>
+						<xPos>477</xPos> 
+						<yPos>119</yPos> 
+						<function>ChapterEnd</function>
+						<parameters><list>
+						</list></parameters>
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>758702390</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>528523856</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>257752261</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+			</list></locationInteractions>
+		</LocationData>
+	</list></locations>
+</ChapterData>

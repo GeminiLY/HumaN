@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<gameName>HumaN</gameName>
+	<editorVersion>1.54</editorVersion>
+	<menuLevelName>C00</menuLevelName>
+	<isSwedish>false</isSwedish>
+	<characters><list>
+		<character>
+			<name>Main</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Paul</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Zero</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (UK)</language>
+				<voiceName>Alice</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Unicorn</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Molly</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Observer</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (UK)</language>
+				<voiceName>Branwen</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Tester</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (UK)</language>
+				<voiceName>Gemma</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Purifier</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Lizzy</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Cleaner</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (UK)</language>
+				<voiceName>Bridget</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Builder</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (Scottish)</language>
+				<voiceName>Iona</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>TB</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Molly</voiceName>
+				<speed>0</speed>
+				<pitch>-2</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>TBc5</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Molly</voiceName>
+				<speed>0</speed>
+				<pitch>-2</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>TBc1</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Molly</voiceName>
+				<speed>0</speed>
+				<pitch>-2</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Mingshi</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (UK)</language>
+				<voiceName>Alice</voiceName>
+				<speed>0</speed>
+				<pitch>0</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Formidable</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Molly</voiceName>
+				<speed>-1</speed>
+				<pitch>-2</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Helena</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (Scottish)</language>
+				<voiceName>Iona</voiceName>
+				<speed>0</speed>
+				<pitch>2</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+		<character>
+			<name>Akagi</name>
+			<voice>
+				<ttsEngine>Readspeaker TTS</ttsEngine>
+				<language>English (US)</language>
+				<voiceName>Kayla</voiceName>
+				<speed>0</speed>
+				<pitch>2</pitch>
+				<volume>100</volume>
+			</voice>
+			<altVoices><list>
+			</list></altVoices>
+		</character>
+	</list></characters>
+	<chapterNames><list>
+			<string>C01</string> 
+	</list></chapterNames>
+</GameData>

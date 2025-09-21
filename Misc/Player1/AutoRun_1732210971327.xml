@@ -1,0 +1,259 @@
+<gameStateData>
+   <chapterName>C01</chapterName>
+   <activeLocation>TheTowerofSiren</activeLocation>
+   <activeInteractable>Purifier</activeInteractable>
+   <activeFlowNode>836767027</activeFlowNode>
+   <variables>
+      <mVariablesList>
+         <list>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>TBSystemActivited</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyAIsDie</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyBIsDie</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>enemyCIsDie</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntPlayerHP</mVariableName>
+               <mValue>3</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>isSupplied</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntArtilleryNum</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntFighterPlaneNum</mVariableName>
+               <mValue>2</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntTorpedNum</mVariableName>
+               <mValue>2</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntenemyAHP</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntenemyBHP</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntenemyCHP</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntEvent</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>haveCheckTBTower</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntHumanity</mVariableName>
+               <mValue>0</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordA</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordB</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordC</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordD</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>passwordE</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>trustBuilder</mVariableName>
+               <mValue>true</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.BooleanVariable">
+               <mVariableName>canLeave</mVariableName>
+               <mValue>false</mValue>
+            </object>
+            <object class="se.deig.core.logic.engine.gamedata.IntegerVariable">
+               <mVariableName>CntPruifierDice</mVariableName>
+               <mValue>4</mValue>
+            </object>
+         </list>
+      </mVariablesList>
+   </variables>
+   <inCutscene>false</inCutscene>
+   <forkNodesVisitedList>
+      <hashSet>
+         <object class="java.lang.Long">631722487</object>
+         <object class="java.lang.Long">797328119</object>
+         <object class="java.lang.Long">342273395</object>
+         <object class="java.lang.Long">4241102</object>
+         <object class="java.lang.Long">289259235</object>
+      </hashSet>
+   </forkNodesVisitedList>
+   <actLinesPlayedList>
+      <hashSet>
+         <object class="java.lang.Long">161255326</object>
+         <object class="java.lang.Long">689081360</object>
+         <object class="java.lang.Long">958631463</object>
+         <object class="java.lang.Long">319803146</object>
+         <object class="java.lang.Long">619802873</object>
+         <object class="java.lang.Long">798517649</object>
+         <object class="java.lang.Long">209134973</object>
+         <object class="java.lang.Long">972739825</object>
+         <object class="java.lang.Long">174816864</object>
+         <object class="java.lang.Long">141674623</object>
+         <object class="java.lang.Long">739693056</object>
+         <object class="java.lang.Long">847423381</object>
+         <object class="java.lang.Long">814362770</object>
+         <object class="java.lang.Long">19715893</object>
+         <object class="java.lang.Long">847811731</object>
+         <object class="java.lang.Long">890445583</object>
+         <object class="java.lang.Long">439018804</object>
+         <object class="java.lang.Long">401002745</object>
+         <object class="java.lang.Long">105301350</object>
+         <object class="java.lang.Long">499554022</object>
+         <object class="java.lang.Long">834496415</object>
+         <object class="java.lang.Long">344155809</object>
+         <object class="java.lang.Long">464364425</object>
+         <object class="java.lang.Long">440085790</object>
+         <object class="java.lang.Long">645091669</object>
+         <object class="java.lang.Long">415795426</object>
+         <object class="java.lang.Long">689922097</object>
+         <object class="java.lang.Long">959100953</object>
+         <object class="java.lang.Long">724164381</object>
+         <object class="java.lang.Long">905454796</object>
+         <object class="java.lang.Long">663977894</object>
+         <object class="java.lang.Long">91372357</object>
+         <object class="java.lang.Long">855865908</object>
+         <object class="java.lang.Long">286645034</object>
+         <object class="java.lang.Long">995145488</object>
+         <object class="java.lang.Long">614368730</object>
+         <object class="java.lang.Long">766428392</object>
+         <object class="java.lang.Long">679809731</object>
+         <object class="java.lang.Long">501767087</object>
+         <object class="java.lang.Long">225114925</object>
+         <object class="java.lang.Long">725871371</object>
+         <object class="java.lang.Long">596564419</object>
+         <object class="java.lang.Long">733185506</object>
+         <object class="java.lang.Long">631162567</object>
+         <object class="java.lang.Long">533990798</object>
+         <object class="java.lang.Long">846567214</object>
+         <object class="java.lang.Long">931251421</object>
+         <object class="java.lang.Long">523092594</object>
+         <object class="java.lang.Long">263303662</object>
+         <object class="java.lang.Long">167994208</object>
+         <object class="java.lang.Long">990485101</object>
+         <object class="java.lang.Long">854041984</object>
+         <object class="java.lang.Long">484825484</object>
+         <object class="java.lang.Long">899630323</object>
+         <object class="java.lang.Long">595083798</object>
+         <object class="java.lang.Long">107680517</object>
+         <object class="java.lang.Long">985271755</object>
+         <object class="java.lang.Long">583593659</object>
+         <object class="java.lang.Long">137426759</object>
+         <object class="java.lang.Long">378089713</object>
+         <object class="java.lang.Long">519321228</object>
+         <object class="java.lang.Long">926540352</object>
+         <object class="java.lang.Long">782368735</object>
+         <object class="java.lang.Long">704421762</object>
+         <object class="java.lang.Long">507038394</object>
+         <object class="java.lang.Long">222920139</object>
+         <object class="java.lang.Long">197415233</object>
+         <object class="java.lang.Long">239117510</object>
+         <object class="java.lang.Long">929714413</object>
+         <object class="java.lang.Long">488957100</object>
+         <object class="java.lang.Long">376429797</object>
+         <object class="java.lang.Long">125639415</object>
+         <object class="java.lang.Long">756935570</object>
+         <object class="java.lang.Long">818323797</object>
+         <object class="java.lang.Long">65251703</object>
+         <object class="java.lang.Long">749094706</object>
+         <object class="java.lang.Long">619074419</object>
+         <object class="java.lang.Long">215178309</object>
+         <object class="java.lang.Long">690452159</object>
+         <object class="java.lang.Long">416157267</object>
+         <object class="java.lang.Long">943663010</object>
+         <object class="java.lang.Long">335067482</object>
+         <object class="java.lang.Long">395057704</object>
+         <object class="java.lang.Long">128149509</object>
+         <object class="java.lang.Long">752309886</object>
+         <object class="java.lang.Long">395507771</object>
+         <object class="java.lang.Long">617761662</object>
+         <object class="java.lang.Long">857505713</object>
+         <object class="java.lang.Long">277975871</object>
+         <object class="java.lang.Long">136226734</object>
+         <object class="java.lang.Long">981106632</object>
+         <object class="java.lang.Long">627316694</object>
+         <object class="java.lang.Long">128715295</object>
+         <object class="java.lang.Long">936223102</object>
+         <object class="java.lang.Long">44332561</object>
+         <object class="java.lang.Long">496039975</object>
+         <object class="java.lang.Long">195218459</object>
+         <object class="java.lang.Long">28793869</object>
+         <object class="java.lang.Long">290909672</object>
+         <object class="java.lang.Long">733494392</object>
+         <object class="java.lang.Long">33337402</object>
+         <object class="java.lang.Long">333730607</object>
+         <object class="java.lang.Long">423294964</object>
+         <object class="java.lang.Long">440294129</object>
+         <object class="java.lang.Long">668716043</object>
+         <object class="java.lang.Long">26845517</object>
+         <object class="java.lang.Long">76918851</object>
+         <object class="java.lang.Long">127020105</object>
+         <object class="java.lang.Long">932625738</object>
+         <object class="java.lang.Long">595533986</object>
+         <object class="java.lang.Long">879592847</object>
+         <object class="java.lang.Long">601285685</object>
+         <object class="java.lang.Long">775102165</object>
+         <object class="java.lang.Long">612040861</object>
+         <object class="java.lang.Long">258549390</object>
+         <object class="java.lang.Long">5473716</object>
+         <object class="java.lang.Long">202951153</object>
+         <object class="java.lang.Long">844889008</object>
+         <object class="java.lang.Long">744498828</object>
+         <object class="java.lang.Long">961193895</object>
+         <object class="java.lang.Long">77091189</object>
+         <object class="java.lang.Long">541517992</object>
+         <object class="java.lang.Long">568544013</object>
+         <object class="java.lang.Long">619558146</object>
+         <object class="java.lang.Long">759455413</object>
+         <object class="java.lang.Long">959595459</object>
+         <object class="java.lang.Long">2622940</object>
+         <object class="java.lang.Long">593506708</object>
+         <object class="java.lang.Long">846610306</object>
+         <object class="java.lang.Long">722439929</object>
+         <object class="java.lang.Long">930877066</object>
+         <object class="java.lang.Long">896648328</object>
+         <object class="java.lang.Long">783190100</object>
+         <object class="java.lang.Long">795806612</object>
+         <object class="java.lang.Long">946835346</object>
+         <object class="java.lang.Long">128809296</object>
+         <object class="java.lang.Long">925695442</object>
+         <object class="java.lang.Long">186937563</object>
+      </hashSet>
+   </actLinesPlayedList>
+   <savefileName>Player1</savefileName>
+   <chapterNotStarted>true</chapterNotStarted>
+   <gameOver>false</gameOver>
+</gameStateData>

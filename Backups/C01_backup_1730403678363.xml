@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ChapterData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<id>931785280</id>
+	<gameName>HumaN</gameName>
+	<saveTime>1730403119145</saveTime>
+	<chapterName>C01</chapterName>
+	<editorVersion>1.53</editorVersion>
+	<characters><list>
+		<string>Main</string>
+		<string>Zero</string>
+		<string>asideInAPlay</string>
+	</list></characters>
+	<variables><list>
+	</list></variables>
+	<locations><list>
+		<LocationData>
+			<id>878398043</id>
+			<locationName>void</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>893645231</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>5</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>944260034</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>448359186</id>
+							<connectedToId>4241102</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>13</xPos> 
+						<yPos>14</yPos> 
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionForkNode"> 
+						<id>4241102</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>638523700</id>
+							<connectedToId>603404056</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+						<Output xsi:type="Output"> 
+							<id>607417371</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>true</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>91</xPos> 
+						<yPos>15</yPos> 
+						<firstTimeTargetNode>603404056</firstTimeTargetNode>
+						<defaultOutput>-1</defaultOutput>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>603404056</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>78519428</id>
+							<connectedToId>405012837</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D01_L01</audioID>
+								<textToEditor>第XXX次重启开始。。。</textToEditor>
+								<textToUnity>第XXX次重启开始。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>168</xPos> 
+						<yPos>16</yPos> 
+						<sequenceNr>1</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>405012837</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>271702857</id>
+							<connectedToId>622916292</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D02_L01</audioID>
+								<textToEditor>。。。。。。重启中。。。。。。</textToEditor>
+								<textToUnity>。。。。。。重启中。。。。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>243</xPos> 
+						<yPos>16</yPos> 
+						<sequenceNr>2</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>622916292</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>718485115</id>
+							<connectedToId>358084337</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D03_L01</audioID>
+								<textToEditor>。。。。。。</textToEditor>
+								<textToUnity>。。。。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>321</xPos> 
+						<yPos>17</yPos> 
+						<sequenceNr>3</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>358084337</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>560234107</id>
+							<connectedToId>596322404</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D04_L01</audioID>
+								<textToEditor>。。。重启完成。。。</textToEditor>
+								<textToUnity>。。。重启完成。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>391</xPos> 
+						<yPos>16</yPos> 
+						<sequenceNr>4</sequenceNr>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionCodeNode"> 
+						<id>596322404</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>460089228</id>
+							<connectedToId>327562490</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>464</xPos> 
+						<yPos>16</yPos> 
+						<function>ShowCharacter</function>
+						<parameters><list>
+							<CodenodeParameter><name>character</name><value>Zero</value><type>Character</type></CodenodeParameter>
+							<CodenodeParameter><name>side</name><value>LEFT</value><type>Side</type></CodenodeParameter>
+						</list></parameters>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionDialogNode"> 
+						<id>327562490</id>
+					<outputs><list>
+						<Output xsi:type="DialogChoice"> 
+							<id>926601979</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+							<voiceactingData xsi:type="VoiceData"> 
+								<audioID>C01_void_Enter_D05_L01</audioID>
+								<textToEditor>这一次，也拜托你了。。。</textToEditor>
+								<textToUnity>这一次，也拜托你了。。。</textToUnity>
+							</voiceactingData>
+							<conditions><list>
+							</list></conditions>
+						</Output>
+					</list></outputs>
+						<xPos>551</xPos> 
+						<yPos>19</yPos> 
+						<sequenceNr>5</sequenceNr>
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>155755707</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>584299948</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>179281612</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+				<InteractionData>
+					<id>166966802</id>
+					<interactionName>Zero</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_void_Zero</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.48301485</x>
+					<y>0.4215501</y>
+					<dialogCounters>0</dialogCounters>
+					<imageOffsetX>8</imageOffsetX>
+					<imageOffsetY>60</imageOffsetY>
+					<zoom>48</zoom>
+					<conditions><list>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>308772081</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>747206984</id>
+								<connectedToId>-1</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>100</xPos> 
+							<yPos>100</yPos> 
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+			</list></locationInteractions>
+		</LocationData>
+		<LocationData>
+			<id>93399201</id>
+			<locationName>entrance</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>439241025</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>255156359</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>776236737</id>
+							<connectedToId>412942627</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionForkNode"> 
+						<id>412942627</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>866385747</id>
+							<connectedToId>939985725</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+						<Output xsi:type="Output"> 
+							<id>333692236</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>true</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>220</xPos> 
+						<yPos>100</yPos> 
+						<firstTimeTargetNode>939985725</firstTimeTargetNode>
+						<defaultOutput>-1</defaultOutput>
+					</InteractionFlowNode>
+					<InteractionFlowNode xsi:type="InteractionActNode"> 
+						<id>939985725</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>365086129</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>358</xPos> 
+						<yPos>99</yPos> 
+						<sequenceNr>1</sequenceNr>
+						<commentText></commentText>
+						<lines><list>
+							<ActLine>
+								<id>344911583</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_entrance_Enter_A01_L01</audioID>
+									<textToEditor>唔，头好痛，这里是哪？发生了什么</textToEditor>
+									<textToUnity>唔，头好痛，这里是哪？发生了什么</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>995681999</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_entrance_Enter_A01_L02</audioID>
+									<textToEditor>欢迎来到碧蓝航线！</textToEditor>
+									<textToUnity>欢迎来到碧蓝航线！</textToUnity>
+								</voiceactingData>
+								<character>asideInAPlay</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>466324885</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_entrance_Enter_A01_L03</audioID>
+									<textToEditor></textToEditor>
+									<textToUnity></textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>406207097</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_entrance_Enter_A01_L04</audioID>
+									<textToEditor>11111111111111</textToEditor>
+									<textToUnity>11111111111111</textToUnity>
+								</voiceactingData>
+								<character>asideInAPlay</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+							<ActLine>
+								<id>76312512</id>
+								<voiceactingData xsi:type="VoiceData"> 
+									<audioID>C01_entrance_Enter_A01_L05</audioID>
+									<textToEditor>hi 11111111111111111111111111111111</textToEditor>
+									<textToUnity>hi 11111111111111111111111111111111</textToUnity>
+								</voiceactingData>
+								<character>Main</character>
+								<preDelayMS>0</preDelayMS>
+								<emotionFlag>neutral</emotionFlag>
+								<innerMonolog>false</innerMonolog>
+							</ActLine>
+						</list></lines>
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>371395887</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>460270550</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>59380406</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+				<InteractionData>
+					<id>805949046</id>
+					<interactionName>goOut</interactionName>
+					<voiceactingData xsi:type="VoiceData"> 
+						<audioID>C01_entrance_goOut</audioID>
+						<textToEditor></textToEditor>
+						<textToUnity></textToUnity>
+					</voiceactingData>
+					<x>0.49150744</x>
+					<y>0.6616257</y>
+					<dialogCounters>0</dialogCounters>
+					<imageOffsetX>0</imageOffsetX>
+					<imageOffsetY>0</imageOffsetY>
+					<zoom>100</zoom>
+					<conditions><list>
+					</list></conditions>
+					<comments><list>
+					</list></comments>
+					<flowNodes><list>
+						<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+							<id>572790293</id>
+						<outputs><list>
+							<Output xsi:type="Output"> 
+								<id>911541897</id>
+								<connectedToId>17581492</connectedToId>
+								<isDefault>false</isDefault>
+								<commentText></commentText>
+							</Output>
+						</list></outputs>
+							<xPos>100</xPos> 
+							<yPos>100</yPos> 
+						</InteractionFlowNode>
+						<InteractionFlowNode xsi:type="InteractionTransitionNode"> 
+							<id>17581492</id>
+							<xPos>254</xPos> 
+							<yPos>105</yPos> 
+							<targetLocation>harbourDistrict</targetLocation>
+						</InteractionFlowNode>
+					</list></flowNodes>
+				</InteractionData>
+			</list></locationInteractions>
+		</LocationData>
+		<LocationData>
+			<id>328249637</id>
+			<locationName>harbourDistrict</locationName>
+			<chapterName>C01</chapterName>
+			<enterInteraction>
+				<id>428666586</id>
+				<interactionName>Enter</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>702017917</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>418152295</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</enterInteraction>
+			<exitInteraction>
+				<id>498297101</id>
+				<interactionName>Exit</interactionName>
+				<voiceactingData xsi:type="VoiceData"> 
+					<audioID>null</audioID>
+					<textToEditor></textToEditor>
+					<textToUnity></textToUnity>
+				</voiceactingData>
+				<dialogCounters>0</dialogCounters>
+				<imageOffsetX>0</imageOffsetX>
+				<imageOffsetY>0</imageOffsetY>
+				<zoom>100</zoom>
+				<conditions><list>
+				</list></conditions>
+				<comments><list>
+				</list></comments>
+				<flowNodes><list>
+					<InteractionFlowNode xsi:type="InteractionFlowStart"> 
+						<id>149484256</id>
+					<outputs><list>
+						<Output xsi:type="Output"> 
+							<id>192259626</id>
+							<connectedToId>-1</connectedToId>
+							<isDefault>false</isDefault>
+							<commentText></commentText>
+						</Output>
+					</list></outputs>
+						<xPos>100</xPos> 
+						<yPos>100</yPos> 
+					</InteractionFlowNode>
+				</list></flowNodes>
+			</exitInteraction>
+			<locationInteractions><list>
+			</list></locationInteractions>
+		</LocationData>
+	</list></locations>
+</ChapterData>
